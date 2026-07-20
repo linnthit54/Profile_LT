@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;   
+}
+
+body{
+    background-color:#5e739d;
+
+}
+
+
+.logo{
+    font-size: 30px;
+    color: #fff;
+    padding-right: 0px;
+}
+
+h2{
+    color: rgba(2, 2, 27, 0.8);
+    font-size: 30px;
+    padding: 0px;
+
+}
+.navbar {
+    background-color: #333;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+}
+
+.nav-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    text-decoration: none;
+    background-color: #555;
+}
+
+.profile {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 40px;
+    background-color: #f4f4f4;
+    gap: 0px;
+    
+}
+
+.profile-container {   
+    display: flex;          
+    align-items: center;         
+    gap: 20px;                  
+    margin-top: 3px;
+}
+
+.profile-info h1 {
+    font-size: 2rem;
+    margin: 0;
+    color: white;
+}
+
+.profile-info ul{
+    list-style: disc;
+    padding-left: 30px;
+    margin: 0;
+
+}
+
+.profile-info li{
+    font-size: 1rem;
+    margin: 5px ;
+    color: #f4f4f4; /* light text for contrast */
+}
+
+.demo-box{
+    background-color: rgb(157, 180, 204);
+    padding: 5px;
+    margin-top: 15px;
+    border-radius:20px;
+    border-left: 7px solid red;
+}
+.demo-box h2, .demo-box h3 ,.demo-box p{
+    margin-bottom: 8px;
+}
+
+.main-footer{
+    background-color: #8a97b1;
+    width: 100%;
+    padding: 10px;
+    margin-top: 40px;
+    text-align: center;
+}
